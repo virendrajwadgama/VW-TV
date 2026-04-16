@@ -1,0 +1,4 @@
+cd c:\Users\Admin\Downloads\Virendra\tradingview-mcp
+git remote add origin https://github.com/virendrajwadgama/tradingview-mcp.git
+git branch -M main
+git push -u origin main
